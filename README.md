@@ -1,16 +1,32 @@
-## Hi there 👋
+### Hey there! 👋
 
-<!--
-**MixterTom/MixterTom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Tech Entrepreneur** and highly motivated Software Developer based in Vietnam 🇻🇳.
 
-Here are some ideas to get you started:
+I build robust applications and **laser-focused solutions** to **address core pain points** of small businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### My Journey & Expertise
+
+* **Academic Background**: Unique blend of IT study at **Yeungnam University** (Korea 🇰🇷) and **FPT University** (Vietnam). Set to graduate in May 2026.
+* **Entrepreneurial Spirit**: **Co-founded a software company** for two years, learning the true meaning of **delivering concise, streamlined solutions** under pressure.
+* **What I Value**: Building efficient, scalable code and **investigating alternatives** to optimize systems.
+
+### My Tech Stack & Current Focus
+
+| Category | Tools/Languages |
+| :--- | :--- |
+| **Backend** | Python, Node.js (Express), PostgreSQL |
+| **Frontend** | React, Next.js, TypeScript |
+| **Cloud/DevOps** | AWS, Docker, CI/CD |
+| **Currently Exploring** | [Điền vào đây: Ví dụ: AI/ML, Web3, Rust] |
+
+### Fun Facts:
+
+* I balance my technical passion with **Learning Korean, Running, Reading**.
+* My dual academic path gave me a global perspective on tech challenges.
+* I thrive in high-pressure environments, thanks to my startup experience.
+
+<br>
+
+**Feel free to reach out for collaboration or a quick chat!**
