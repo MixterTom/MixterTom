@@ -16,10 +16,11 @@ I build robust applications and **laser-focused solutions** to **address core pa
 
 | Category | Tools/Languages |
 | :--- | :--- |
-| **Backend** | Python, Node.js (Express), PostgreSQL |
-| **Frontend** | React, Next.js, TypeScript |
+| **Prototype** | Figma, Photoshop, AI |
+| **Backend** | Python, Node.js, PostgreSQL, MongoDB, MSSQL |
+| **Frontend** | React, Next.js, TypeScript, Vue, Angular |
 | **Cloud/DevOps** | AWS, Docker, CI/CD |
-| **Currently Exploring** | [Điền vào đây: Ví dụ: AI/ML, Web3, Rust] |
+| **Currently Exploring** | AI/ML, Flutter |
 
 ### Fun Facts:
 
